@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "szkocja",
+  "version": "${version}",
+  "name": "Szk0cja Kosmetyki",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.szkocja.SzkocjaClient"] },
+  "depends": { "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+}
